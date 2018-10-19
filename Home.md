@@ -8,6 +8,12 @@ Welcome to the ceng-407-408-Visual-Assistance-for-Blind-People wiki!
 
 Project Description:
 
+There is a great need of assistance for blind people to improve their life quality. There are several AI controlled goggles for blind people however
+those goggles aren’t for everyone because their prices are extremely high. Every Blind people require a product which is not expensive and help
+them to get rid of the blind stick. In this project; by using a camera, a software will detect obstacles and recognize what the object is. After the
+recognition, the software will pronounce the name of the object to the user and suggest a movement to avoid it. For example, These objects cars,
+traffic lights, trash cans.
+
 
 
 Contents of this Wiki Page:
