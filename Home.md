@@ -18,7 +18,7 @@ traffic lights, trash cans.
 
 Contents of this Wiki Page:
 * [Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-Visual-Assistance-for-Blind-People/wiki/PROJECT-WORK-PLAN)
-* Literature Review
+* [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-Visual-Assistance-for-Blind-People/wiki/Literature-Review)
 * SRS
 * SDD
 * Project Report
