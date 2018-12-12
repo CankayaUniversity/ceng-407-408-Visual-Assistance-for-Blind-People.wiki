@@ -22,4 +22,4 @@ Contents of this Wiki Page:
 * SRS
 * SDD
 * Project Report
-* Project Website
+* [Project Website](https://github.com/CankayaUniversity/ceng-407-408-Visual-Assistance-for-Blind-People/wiki/Literature-Review)
