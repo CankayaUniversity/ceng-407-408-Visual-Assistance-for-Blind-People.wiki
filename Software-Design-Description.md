@@ -1,11 +1,11 @@
 # Software Design Description 
 ## 1. Introduction 
 ### 1.1. Purpose
- 	The purpose of this Software Design Document (SDD) is providing the details of project titled as "Visual Assistance for Blind People". 
+The purpose of this Software Design Document (SDD) is providing the details of project titled as "Visual Assistance for Blind People". 
 First of all, our target audiences are blind or low vision people. This assistance service aims, help to disabled people in their daily life. Assistance service has online website, family relatives or volunteers will help to get information of what is standing in front of them. 
- 	There will be two data base parts. One is Local another is Online part. Local has local variables such as contacts of the family. These informations are private. There is no need to publish other users. Also, local user can upload an image of a new face or a new object instantly. Online part has common datas. For instance, a tree or car. There will be access from web site to volunteers and user’s family relatives or friends. They can upload an image for a new item. There will be a weekly controls and updates to confirm the datas before publish to users.
- 	On the other hand, the service provides distance concept. It will calculate the distance between user and the object. However, the program works only for objects. The user doesn’t need to know a face’s distance.
- 	In order to provide a better comprehension, this SDD includes various diagrams such as UML diagram of the project, activity diagram and block diagram.
+There will be two data base parts. One is Local another is Online part. Local has local variables such as contacts of the family. These informations are private. There is no need to publish other users. Also, local user can upload an image of a new face or a new object instantly. Online part has common datas. For instance, a tree or car. There will be access from web site to volunteers and user’s family relatives or friends. They can upload an image for a new item. There will be a weekly controls and updates to confirm the datas before publish to users.
+On the other hand, the service provides distance concept. It will calculate the distance between user and the object. However, the program works only for objects. The user doesn’t need to know a face’s distance.
+In order to provide a better comprehension, this SDD includes various diagrams such as UML diagram of the project, activity diagram and block diagram.
 ### 1.2. Scope of Project
 This document includes brief and complete description about the design of Project which is named as Visual Assistance for Blinde People.
 
