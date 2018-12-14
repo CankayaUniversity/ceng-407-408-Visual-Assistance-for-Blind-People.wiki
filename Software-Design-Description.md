@@ -39,12 +39,14 @@ For developing the project, we have planned to use Python programming language f
 For keeping the datas we will use MySQL with MySQLdb. MySQL is also easy to use and the interface of that works perfectly with not only Python also website. It fits us. MySQL and Python connects each other with MySQLdb attachment. Python and MySQL are perfect match. Thus, the product at the end can include less bugs and errors and with this kind of product, it is easier to attract the people. 
  
 ### 2.2. Class Diagram
-![](http://77.245.159.20/~visualassistance/sddgit/classdiagram.png)
+
+![](http://77.245.159.20/~visualassistance/sddgit/classdiagram.PNG)
 **Figure 1 Class Diagram of Visual Assistance for Blinde People**
 
 Figure 1 shows the relationships between connection and connection. The center of the Visual Assistance for Blind People project is object oriented. Editing and naming of undefined objects can be done by all users on the system. Customers and users can edit their personal accounts. The admin group has all the functions on the system. Admin group users can edit, delete, add and search objects. The message generation function can provide functions such as user search and message display through the table it is connected to. The editor has functions that allow users to define objects and to identify user’s guides for which they are relatives. The functions in tables are generally used to describe undefined objects. In this database system that operates on both sides of the server and local area, the importance of reaching objects is of great importance for the users. In this system where the objects need to be correctly communicated to the users, besides the artificial intelligence, there is a need for the customer and editor group.
 
 ### 2.3. Architecture Design of Visual Assistance for Blind People
+
 ### 2.3.1. Editor Operations
 
 Summary : This system consists of the operations that editor can do for user. This is an interface that editor can create a support request. Editor also can follow the every situation of these support requests. Besides, editor can create a user list for users. 
@@ -118,19 +120,19 @@ Priority: Medium
 
 ### 2.4. Activity Diagram 
 
-![](http://77.245.159.20/~visualassistance/sddgit/ActivityDiagram.png)
+![](http://77.245.159.20/~visualassistance/sddgit/ActivityDiagram.PNG)
 Figure 2 Activity Diagram of Visual Assistance for Blind People
 
 Figure 2 shows how Visual Assistance for Blind People sytsem Works as an activty diagram. After the program is started, the user is redirected to the start page. Firstly, the services are checked as soon as they start working. It is important that the camera and headset connections are working. In case our services and connections are not active, the system provides return. When connected, the image processing process starts. The main focus of our system is to enable the user to walk. If the system sees an obstacle during image processing, the user is notified when the buzzer is activated. If the obstacle is still closing the area of our user, the warning is activated again. In cases where there is no obstacle, users can continue their movements without warning. We are looking for simple and useful ways to ensure that users can walk in this logic process without being harmed.
 
 ### 2.5. Database Diagram
 
-![](http://77.245.159.20/~visualassistance/sddgit/global.png)
+![](http://77.245.159.20/~visualassistance/sddgit/global.PNG)
 Figure 3 Database Diagram of Visual Assistance for Blind People in Global
 
 Figure 3 shows the database diagram of the Visual Aid for the Visually Impaired System. The sections where the Editor, User and Admin tables are separated by the types of users in the system. User table space for the visually impaired. The people in the Customer table were identified as people working in the website and development area. Users created in the Editor table are users dedicated to identifying unidentified objects that are shared on the website. Object table for each object in a detailed way to record the database according to the type. The Directory Table enables the visually impaired user to register his contacts with his face recognition system. The Ticket Table and Message Table are working together. A section dedicated to communicate with users who have problems through the website.
 
-![](http://77.245.159.20/~visualassistance/sddgit/local.png) 
+![](http://77.245.159.20/~visualassistance/sddgit/local.PNG) 
 Figure 4 Database Diagram of Visual Assistance for Blind People in Local
 
 First of all, the reason of our 2 different database design is to keep minimum data at the local and to obtain a fast running system. Admin, Costumer, and Ticket and Message tables were not used in the local database compared to server side. In this way, we keep user information, information about the objects and the guide in the local section. The table and data density in the server area will increase in quantity over time, but users need to operate their devices without interruption. Considering the performance and battery life of the product, one of the places where we should be thrifty in the system is the database.
