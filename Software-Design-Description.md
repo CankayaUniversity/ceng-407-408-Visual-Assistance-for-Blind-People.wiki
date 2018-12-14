@@ -120,26 +120,26 @@ Priority: Medium
 
 ### 2.4. Activity Diagram 
 
-![](http://77.245.159.20/~visualassistance/sddgit/ActivityDiagram.PNG)
-Figure 2 Activity Diagram of Visual Assistance for Blind People
+![](http://77.245.159.20/~visualassistance/sddgit/ActivityDiagram.png)
+**Figure 2 Activity Diagram of Visual Assistance for Blind People**
 
 Figure 2 shows how Visual Assistance for Blind People sytsem Works as an activty diagram. After the program is started, the user is redirected to the start page. Firstly, the services are checked as soon as they start working. It is important that the camera and headset connections are working. In case our services and connections are not active, the system provides return. When connected, the image processing process starts. The main focus of our system is to enable the user to walk. If the system sees an obstacle during image processing, the user is notified when the buzzer is activated. If the obstacle is still closing the area of our user, the warning is activated again. In cases where there is no obstacle, users can continue their movements without warning. We are looking for simple and useful ways to ensure that users can walk in this logic process without being harmed.
 
 ### 2.5. Database Diagram
 
 ![](http://77.245.159.20/~visualassistance/sddgit/global.PNG)
-Figure 3 Database Diagram of Visual Assistance for Blind People in Global
+**Figure 3 Database Diagram of Visual Assistance for Blind People in Global**
 
 Figure 3 shows the database diagram of the Visual Aid for the Visually Impaired System. The sections where the Editor, User and Admin tables are separated by the types of users in the system. User table space for the visually impaired. The people in the Customer table were identified as people working in the website and development area. Users created in the Editor table are users dedicated to identifying unidentified objects that are shared on the website. Object table for each object in a detailed way to record the database according to the type. The Directory Table enables the visually impaired user to register his contacts with his face recognition system. The Ticket Table and Message Table are working together. A section dedicated to communicate with users who have problems through the website.
 
 ![](http://77.245.159.20/~visualassistance/sddgit/local.PNG) 
-Figure 4 Database Diagram of Visual Assistance for Blind People in Local
+**Figure 4 Database Diagram of Visual Assistance for Blind People in Local**
 
 First of all, the reason of our 2 different database design is to keep minimum data at the local and to obtain a fast running system. Admin, Costumer, and Ticket and Message tables were not used in the local database compared to server side. In this way, we keep user information, information about the objects and the guide in the local section. The table and data density in the server area will increase in quantity over time, but users need to operate their devices without interruption. Considering the performance and battery life of the product, one of the places where we should be thrifty in the system is the database.
 2.6. Use Case Realizations
 
 ![](http://77.245.159.20/~visualassistance/sddgit/UseCaseRealizations.png)
-Figure 5 Components of Visual Assistance for Blind People
+**Figure 5 Components of Visual Assistance for Blind People**
 
 ### 2.6.1 Brief  Description of Figure 5
 In Figure 5, two main modules and their properties are stated. These are GUI Desigb and Synchronization Mode. These modules have five sub-modules in total. Detailed information is given below.
@@ -164,6 +164,6 @@ The reporting panel is a separate panel where the only editors can log in with t
 
 This sub-module is included in the project for the realization of synchrozation without being installed on the system. By creating a queue at the times determined by the system, data will be exchanged by running an API between all user devices registered in the system by performing a synchronization between the global and local database. Therefore, the time control will perform a healthier process by determining the hours we will load on our server.
 
-2.6.1.2.2. Result Info
+### 2.6.1.2.2. Result Info
 
 This sub-module is intended for the purpose of transmitting information to the user. All synchrozation processes that are performed regularly in the database will be recorded with time and date formats and this information will be displayed in the editor panel. When a setback occurs, the result information can be checked and the necessary operations can be done manually. If the system makes synchrozation, the user will be informed regularly about this situation.
