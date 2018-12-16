@@ -58,7 +58,7 @@ Software Development Lifecycle 	Terminology that defines the phases of the softw
  This product will develop for blind or low vision people. The aim of this service is to help someone blind or low vision however, this service works with the stick. The most important purpose of this service which will process broadcast, is to protect the user from a possible accident. If user wants to open an account to relatives, the relative or close family member can introduce contacts to this service, in this way the software recognize the contact and tell the user. 
  This contact list prepared by relative of the user. A support system will be created considering the bug’s. At the same time, a reporting system was considered considering the possibility of taking the project further.
 
-##2.2.	Development Methodology
+## 2.2.	Development Methodology
 
  The methodology we plan to use when developing the project is the agile software methodology. In the interviews we had before, we had access to a few people to help us.
  Agile software development; It is necessary to implement the activities of the software development process in a recursive manner and gradually improve the software product by using the values created by Agile union and by applying the principles.
@@ -134,23 +134,14 @@ Persons with editor and admin authority will be able to use the login system. Th
 Initial Step by Step Description:
 
 1.	The editor logs in with the appropriate username and password.
-
 1.1.	If the editor's username and password are invalid, they will be redirected to the login page again.
-
 2.	Admin will log in with the appropriate user name and password
-
 2.1.	If the username and password of the admin are invalid, they will be redirected to the login page again.
-
-3.	. Admin or Editor can click “Forgot Password” button.
-
+3.	Admin or Editor can click “Forgot Password” button.
 3.1.	If the admin or editor clicks on the "Forgot Password" button, the system will ask the user the email address registered in the system
-
 3.2.	The system will send a special link for the password change to the email address entered by admin or editor.
-
 3.3.	After clicking the link, password and password repetition will be requested.
-
 3.4.	The new password entered will be updated in the system.
-
 4.	 All users will log out of the system
 
 # 4.	Software System Attributes
