@@ -134,14 +134,24 @@ Persons with editor and admin authority will be able to use the login system. Th
 Initial Step by Step Description:
 
 1.	The editor logs in with the appropriate username and password.
+
 1.1.	If the editor's username and password are invalid, they will be redirected to the login page again.
+
 2.	Admin will log in with the appropriate user name and password
+
 2.1.	If the username and password of the admin are invalid, they will be redirected to the login page again.
+
 3.	Admin or Editor can click “Forgot Password” button.
-3.1.	If the admin or editor clicks on the "Forgot Password" button, the system will ask the user the email address registered in the system
+
+3.1.	If the admin or editor clicks on the "Forgot Password" button, the system will ask the user the email address 
+registered in the system
+
 3.2.	The system will send a special link for the password change to the email address entered by admin or editor.
+
 3.3.	After clicking the link, password and password repetition will be requested.
+
 3.4.	The new password entered will be updated in the system.
+
 4.	 All users will log out of the system
 
 # 4.	Software System Attributes
