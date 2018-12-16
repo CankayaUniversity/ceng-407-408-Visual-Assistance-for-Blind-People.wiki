@@ -1,31 +1,41 @@
 # 1. Introduction 
 ## 1.1.	Purpose
 
-This document describes visual asistance service for blind or low vision people. This asistance service aims to provide a life without hindrances for disabled people. There are classifications for this service to be installed on the system. This visual asistance service has two cameras to see faces and objects. Also calculate the distance where the object is and sends the information to the headphone. The Sofware Requirements Specification document (SRS) describes the hardware and software (functions and it’s activity).         
+ This document describes visual asistance service for blind or low vision people. This asistance service aims to provide a life without hindrances for disabled people. There are classifications for this service to be installed on the system. 
+ This visual asistance service has two cameras to see faces and objects. Also calculate the distance where the object is and sends the information to the headphone. The Sofware Requirements Specification document (SRS) describes the hardware and software (functions and it’s activity).         
 
 ## 1.2.	Scope of Project
 
-The system we want to develop is used with different characteristics of different companies in the World. Some companies transfer the objects to the users via the server, some of them just working on the users by reading the text on paper. The most advanced system for visually impaired people has been developed by the company OrCam. The company can provide information about objects with the glasses they use. The difference between the projects we develop as software is minimal. In this project, the most significant feature of our own project compared to other companies is the price difference. According to sources, the price of this product is around 50 thousand dollars. A blind person must have very good income to buy this product. But in projects developed for people in need of help, those with low financial conditions should also have. Therefore, if we can fulfill the promises we want in the project we will develop, we would like to present it with an appropriate sales price.
+ The system we want to develop is used with different characteristics of different companies in the World. Some companies transfer the objects to the users via the server, some of them just working on the users by reading the text on paper. The most advanced system for visually impaired people has been developed by the company OrCam. The company can provide information about objects with the glasses they use. The difference between the projects we develop as software is minimal. In this project, the most significant feature of our own project compared to other companies is the price difference. According to sources, the price of this product is around 50 thousand dollars. A blind person must have very good income to buy this product. But in projects developed for people in need of help, those with low financial conditions should also have. Therefore, if we can fulfill the promises we want in the project we will develop, we would like to present it with an appropriate sales price.
 
 ### 1.2.1.	What We Do 
 
 •	Image processing; identify objects that the camera sees.
-•	Distance measurement; measuring the distance without hitting objects by seeing the objects around the user while on the move
+
+•	Distance measurement; measuring the distance without hitting objects by seeing the objects around the user while on the move.
+
 •	Audible warning depending on the distance of objects; report the situation by making a user with a buzzer after the distance measurement.
+
 •	Audible warning system; A warning mechanism that converts the text into a sound by finding the objects found in the library after image recognition.
 
 ### 1.2.2.	What We Will Do For
 
 •	Visually impaired
+
 •	People with vision difficulties
 
 ### 1.2.3.	What Are Our Goals
 
 •	To enable a visually handicapped person to walk as far as possible without the need of a staff member.
+
 •	To ensure that users do not hit when approaching objects. Active distance measurement allows the user to walk without hitting obstacles.
+
 •	These objects to recognize certain objects; car, sheet, garbage containers, etc. Improved alert with advanced object recognition algorithm.
+
 •	Alert (3 meter - 2 meter - 1 meter) when approaching objects.
+
 •	The system should be able to select the objects by actively examining all aspects of the image being monitored and to inform the users of the obstacles.
+
 •	To ensure that the visually impaired people have a product by keeping the costs low.
 Compared to other firms working on the same problem, we need to produce a cheaper product to meet the needs of consumers. Our goal is that the people who need; visually impaired people to buy the product.
 
@@ -40,12 +50,12 @@ Software Development Lifecycle 	Terminology that defines the phases of the softw
  
 ## 1.4.	Overview of Document
 
-Dökümanın ilk kısmında genel olarak amaçlarımızdan ve hedeflerimizden bahsetme imkanı bulduk. Bunların yanı sıra kimler için bu projenin yapıldığı ve daha önce bu tarz çalışmalar yapan firmalardan farkımızı anlatmaya çalıştık. Dökümanın devamında ise geliştiricilerin anlayacağı terimler kullanılarak yazılım gereksinimlerinden bahsederek, yazılımın işleyişi hakkında gerekli bilgileri vereceğiz. Aynı zamanda kullandığımız metodoloji hakkında ayrıntılı bilgiye yer vereceğiz. 
+ Dökümanın ilk kısmında genel olarak amaçlarımızdan ve hedeflerimizden bahsetme imkanı bulduk. Bunların yanı sıra kimler için bu projenin yapıldığı ve daha önce bu tarz çalışmalar yapan firmalardan farkımızı anlatmaya çalıştık. Dökümanın devamında ise geliştiricilerin anlayacağı terimler kullanılarak yazılım gereksinimlerinden bahsederek, yazılımın işleyişi hakkında gerekli bilgileri vereceğiz. Aynı zamanda kullandığımız metodoloji hakkında ayrıntılı bilgiye yer vereceğiz. 
 
 # 2.	Overall Description
 ## 2.1.	Product Perspective
 
-This product will develop for blind or low vision people. The aim of this service is to help someone blind or low vision however, this service works with the stick. The most important purpose of this service which will process broadcast, is to protect the user from a possible accident. If user wants to open an account to relatives, the relative or close family member can introduce contacts to this service, in this way the software recognize the contact and tell the user. 
+ This product will develop for blind or low vision people. The aim of this service is to help someone blind or low vision however, this service works with the stick. The most important purpose of this service which will process broadcast, is to protect the user from a possible accident. If user wants to open an account to relatives, the relative or close family member can introduce contacts to this service, in this way the software recognize the contact and tell the user. 
  This contact list prepared by relative of the user. A support system will be created considering the bug’s. At the same time, a reporting system was considered considering the possibility of taking the project further.
 
 ##2.2.	Development Methodology
@@ -104,9 +114,13 @@ There are not any external communications interface requirements.
 ### 3.2.1.	Login System Use Case
 
 Use Case :
+
 •	Login as Editor
+
 •	Login as Admin
+
 •	Forgot Password
+
 •	Logout
 
 Diagram : 
