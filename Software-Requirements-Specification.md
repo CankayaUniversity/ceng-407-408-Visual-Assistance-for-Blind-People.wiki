@@ -43,10 +43,7 @@ Compared to other firms working on the same problem, we need to produce a cheape
  
 Table 1 Glossary of SRS 
 
-Term 	Definition 
-Software Methodogy 	The software methodology determines how the project progresses and how it works.
-Stakeholders 	Any person or company who has rights on the project. 
-Software Development Lifecycle 	Terminology that defines the phases of the software development. 
+![](http://77.245.159.20/~visualassistance/srsgit/tableofsrs.png)
  
 ## 1.4.	Overview of Document
 
@@ -113,7 +110,7 @@ There are not any external communications interface requirements.
 ## 3.2.	Functional Requirements
 ### 3.2.1.	Login System Use Case
 
-Use Case :
+### Use Case :
 
 •	Login as Editor
 
@@ -123,15 +120,17 @@ Use Case :
 
 •	Logout
 
-Diagram : 
- 
-Figure 1 Login System’s Use Case Diagram
+### Diagram : 
 
-Brief Description:
+![](http://77.245.159.20/~visualassistance/srsgit/loginusecase.png)
+ 
+### Figure 1 Login System’s Use Case Diagram
+
+### Brief Description:
 
 Persons with editor and admin authority will be able to use the login system. There are two separate panels defined in these two roles. Both user types will be logged in with the user name and password defined. If users forget their passwords, the system can send e-mail to the registered address and request a password change. Users will be able to leave their user accounts when needed.
 
-Initial Step by Step Description:
+### Initial Step by Step Description:
 
 1.	The editor logs in with the appropriate username and password.
 
