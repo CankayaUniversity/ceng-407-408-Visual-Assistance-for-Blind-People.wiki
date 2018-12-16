@@ -47,7 +47,7 @@ Table 1 Glossary of SRS
  
 ## 1.4.	Overview of Document
 
- Dökümanın ilk kısmında genel olarak amaçlarımızdan ve hedeflerimizden bahsetme imkanı bulduk. Bunların yanı sıra kimler için bu projenin yapıldığı ve daha önce bu tarz çalışmalar yapan firmalardan farkımızı anlatmaya çalıştık. Dökümanın devamında ise geliştiricilerin anlayacağı terimler kullanılarak yazılım gereksinimlerinden bahsederek, yazılımın işleyişi hakkında gerekli bilgileri vereceğiz. Aynı zamanda kullandığımız metodoloji hakkında ayrıntılı bilgiye yer vereceğiz. 
+ On the first part of the document, we have oppurtunity to mention our goals that we want to reach at the end of the project. Besides, we have talked about whom this project will be done and differences from similar projects. Moreover, we have mentioned the requirements of the project, the software development methodology which we are going to use and the functionalities that the product will have.
 
 # 2.	Overall Description
 ## 2.1.	Product Perspective
