@@ -23,4 +23,5 @@ Contents of this Wiki Page:
 * [SDD](https://github.com/CankayaUniversity/ceng-407-408-Visual-Assistance-for-Blind-People/wiki/Software-Design-Description)
 * [Project Report](https://github.com/CankayaUniversity/ceng-407-408-Visual-Assistance-for-Blind-People/wiki/Project-Report)
 * [Project Report (PDF)](https://github.com/CankayaUniversity/ceng-407-408-Visual-Assistance-for-Blind-People/blob/master/Project%20Report%20V2.pdf)
-* [Project Website](http://77.245.159.20/~visualassistance)
+* [Project Website](http://visualassistance.xyz)
+* [Demo Video] (https://www.youtube.com/watch?v=hGmgglEwPdg)
